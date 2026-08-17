@@ -1,2 +1,2 @@
 # Management-System
-Hospital Mangaement system based on appointment
+Hospital Mangaement system based on appointment in c programmong
